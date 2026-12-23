@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme { --color-berry:#7a1f3d; --color-butter:#ffd66b; --color-ink:#2a1a1f; --color-cream:#fff7f8; --font-head:Mitr,sans-serif; }
+body { background:var(--color-cream); color:var(--color-ink); font-family:Sarabun,sans-serif; overflow-x:hidden; }
+h1,h2 { font-family:var(--font-head); }
+.input { width:100%; min-height:48px; border:1px solid #d9bcc4; border-radius:12px; padding:8px 12px; background:#fff; font-size:16px; }
+.btn { display:flex; width:100%; min-height:52px; align-items:center; justify-content:center; border-radius:14px; background:var(--color-berry); color:#fff; font-weight:700; }
